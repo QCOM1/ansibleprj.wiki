@@ -1,4 +1,4 @@
-# apt-get update
+apt-get update
 curl https://s3.amazonaws.com/aws-cli/awscli-bundle.zip -o awscli-bundle.zip
 apt install unzip python  -y
 ./awscli-bundle/install -i /usr/local/aws -b /usr/local/bin/aws
@@ -23,3 +23,4 @@ curl -LO https://storage.googleapis.com/kubernetes-release/release/$(curl -s htt
  kubectl get nodes
  kubectl run sample-nginx --image=nginx --replicas=10 -port=80
  kubectl expose pod sample-nginax --port=80 --type=LoadBalancer
+### 
