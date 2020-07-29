@@ -1,3 +1,8 @@
+https://github.com/k8shari/DevOpsDemos/blob/master/Kubernetes/k8s-setup.md#setup-kubernetes-k8s-cluster-on-aws
+
+valaxy
+
+
 apt-get update
 curl https://s3.amazonaws.com/aws-cli/awscli-bundle.zip -o awscli-bundle.zip
 apt install unzip python  -y
