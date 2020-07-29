@@ -1,3 +1,6 @@
+https://www.youtube.com/watch?v=l7gC4SgW7DU
+
+
 apt-get update && apt-get install -y docker.io
 systemctl enable docker.service
 systemctl start  docker.service
